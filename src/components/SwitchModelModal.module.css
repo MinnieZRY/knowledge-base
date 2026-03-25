@@ -1,0 +1,117 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: transparent;
+  z-index: 100;
+}
+
+.dropdown {
+  position: fixed;
+  top: 130px;
+  left: 195px;
+  width: 300px;
+  background-color: #FFFFFF;
+  border: 1px solid #E0E0EC;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.dropdownTitle {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1A1A2E;
+  border-bottom: 1px solid #E8E8F0;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.option:hover {
+  background-color: #F5F7FA;
+}
+
+.option.selected {
+  background-color: #EEF2FF;
+}
+
+.radio {
+  width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  border: 2px solid #D9D9E0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.option.selected .radio {
+  border-color: #4D7CFE;
+  background-color: #4D7CFE;
+  color: #FFFFFF;
+}
+
+.optionContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.optionName {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1A1A2E;
+}
+
+.optionDesc {
+  font-size: 11px;
+  color: #8C8CA1;
+}
+
+.dropdownFooter {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 10px 16px;
+  border-top: 1px solid #E8E8F0;
+}
+
+.cancelBtn {
+  padding: 6px 16px;
+  border: 1px solid #D9D9E0;
+  border-radius: 6px;
+  background-color: #FFFFFF;
+  font-size: 13px;
+  color: #1A1A2E;
+  cursor: pointer;
+}
+
+.cancelBtn:hover {
+  background-color: #F5F5F8;
+}
+
+.confirmBtn {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4D7CFE;
+  font-size: 13px;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+
+.confirmBtn:hover {
+  background-color: #3D6CE8;
+}

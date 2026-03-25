@@ -1,0 +1,817 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #F5F7FA;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 顶部栏 */
+.topBar {
+  height: 56px;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E8E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  flex-shrink: 0;
+}
+
+.topBarLeft {
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #8C8CA1;
+}
+
+.backIcon {
+  cursor: pointer;
+  color: #8C8CA1;
+}
+
+.backIcon:hover {
+  color: #4D7CFE;
+}
+
+.breadcrumbSeparator {
+  color: #B0B0C0;
+}
+
+.currentPage {
+  color: #1A1A2E;
+  font-weight: 500;
+}
+
+.topBarRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatarCircle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #E8E8F0;
+}
+
+.publicLabel {
+  font-size: 13px;
+  color: #666680;
+}
+
+.dropdownIcon {
+  color: #666680;
+}
+
+/* 设置Tab */
+.settingsTabs {
+  height: 44px;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E8E8F0;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  height: 44px;
+  font-size: 14px;
+  color: #666680;
+  cursor: pointer;
+  position: relative;
+}
+
+.tab::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: transparent;
+}
+
+.tab:hover {
+  color: #4D7CFE;
+}
+
+.tab.activeTab {
+  color: #4D7CFE;
+  font-weight: 600;
+}
+
+.tab.activeTab::after {
+  background-color: #4D7CFE;
+}
+
+/* 内容区域 */
+.contentArea {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.section {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E8F0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid #E8E8F0;
+}
+
+.sectionHeader h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1A1A2E;
+}
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background-color: #4D7CFE;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  background-color: #3D6CE8;
+}
+
+/* 表单 */
+.formSection {
+  padding: 24px;
+}
+
+.formRow {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.label {
+  width: 100px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1A1A2E;
+  line-height: 36px;
+}
+
+.input {
+  flex: 1;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #E0E0E8;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #1A1A2E;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #4D7CFE;
+}
+
+.textarea {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #E0E0E8;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #1A1A2E;
+  resize: none;
+  font-family: inherit;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #4D7CFE;
+}
+
+.select {
+  flex: 1;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #E0E0E8;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #1A1A2E;
+  cursor: pointer;
+}
+
+.radioGroup {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #1A1A2E;
+  cursor: pointer;
+}
+
+.radio input {
+  accent-color: #4D7CFE;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.saveBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 24px;
+  background-color: #4D7CFE;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.saveBtn:hover {
+  background-color: #3D6CE8;
+}
+
+/* 向量切片 */
+.chunkGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 24px;
+}
+
+.chunkCard {
+  padding: 16px;
+  border: 1px solid #E8E8F0;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+}
+
+.chunkHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.chunkHeader h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1A1A2E;
+}
+
+.chunkSize {
+  font-size: 12px;
+  color: #8C8CA1;
+}
+
+.chunkContent {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  color: #8C8CA1;
+  line-height: 1.5;
+}
+
+.chunkActions {
+  display: flex;
+  gap: 8px;
+}
+
+.chunkBtn {
+  padding: 4px 12px;
+  background: none;
+  border: 1px solid #E0E0E8;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #666680;
+  cursor: pointer;
+}
+
+.chunkBtn:hover {
+  border-color: #4D7CFE;
+  color: #4D7CFE;
+}
+
+/* 知识图谱占位 */
+.kgPlaceholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  color: #8C8CA1;
+}
+
+.kgIcon {
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+/* XLSX表格样式 */
+.tableContainer {
+  padding: 0 24px 24px 24px;
+}
+
+.excelTable {
+  border: 1px solid #D9D9E0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tableHeader {
+  display: flex;
+  background-color: #F0F2F8;
+  height: 42px;
+  border-bottom: 1px solid #D9D9E0;
+}
+
+.tableHeader > div {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666680;
+  border-right: 1px solid #D9D9E0;
+}
+
+.tableHeader > div:last-child {
+  border-right: none;
+}
+
+.tableHeader > div {
+  gap: 4px;
+}
+
+.similarityTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 6px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-size: 10px;
+  font-weight: 500;
+  border-radius: 4px;
+  margin-left: 4px;
+}
+
+.tableRow {
+  display: flex;
+  height: 40px;
+  border-bottom: 1px solid #E8E8F0;
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.tableRow.rowAlt {
+  background-color: #F9FAFB;
+}
+
+.tableRow > div {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  font-size: 12px;
+  color: #1A1A2E;
+  border-right: 1px solid #E8E8F0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tableRow > div:last-child {
+  border-right: none;
+}
+
+.col序号 {
+  width: 60px;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.col疾病名称 {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.colICD编码 {
+  width: 120px;
+  flex-shrink: 0;
+}
+
+.col症状描述 {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.col治疗方案 {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.col推荐用药 {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.col所属科室 {
+  flex: 1;
+}
+
+.col操作 {
+  width: 160px;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.actionText {
+  font-size: 12px;
+  color: #4D7CFE;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.actionText:hover {
+  text-decoration: underline;
+}
+
+.actionTextDanger {
+  font-size: 12px;
+  color: #FF4D4F;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.actionTextDanger:hover {
+  text-decoration: underline;
+}
+
+/* 分页 */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding: 8px 0;
+}
+
+.pageInfo {
+  font-size: 12px;
+  color: #8F95B2;
+}
+
+.pageBtns {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pageBtn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #D9D9E0;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+  cursor: pointer;
+  color: #666680;
+}
+
+.pageBtn:disabled {
+  cursor: not-allowed;
+  color: #B0B0C0;
+}
+
+.pageBtn.activePage {
+  background-color: #4D7CFE;
+  border-color: #4D7CFE;
+  color: #FFFFFF;
+}
+
+/* 工具栏 */
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-bottom: 1px solid #E8E8F0;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background-color: #F5F7FA;
+  border: 1px solid #E0E0E8;
+  border-radius: 6px;
+  width: 240px;
+}
+
+.searchBox input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 13px;
+  outline: none;
+}
+
+.searchIcon {
+  color: #8C8CA1;
+}
+
+.toolbarRight {
+  display: flex;
+  gap: 12px;
+}
+
+.editBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background-color: #FFFFFF;
+  border: 1px solid #4D7CFE;
+  border-radius: 6px;
+  color: #4D7CFE;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.editBtn:hover {
+  background-color: #EBF1FF;
+}
+
+.saveBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background-color: #4D7CFE;
+  border: none;
+  border-radius: 6px;
+  color: #FFFFFF;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.saveBtn:hover {
+  background-color: #3D6CE8;
+}
+
+/* 编辑输入框 */
+.editInput {
+  width: 100%;
+  padding: 4px 8px;
+  border: 1px solid #4D7CFE;
+  border-radius: 4px;
+  font-size: 12px;
+  outline: none;
+  background-color: #FFFFFF;
+}
+
+.editInput:focus {
+  border-color: #3D6CE8;
+  box-shadow: 0 0 0 2px rgba(77, 124, 254, 0.1);
+}
+
+/* Toast提示 */
+.toast {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background-color: #52C41A;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 2000;
+  animation: toastIn 0.3s ease;
+}
+
+.toastIcon {
+  color: #FFFFFF;
+  font-size: 14px;
+}
+
+.toast span {
+  font-size: 14px;
+  color: #FFFFFF;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+/* 弹窗样式 */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modalDialog {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 520px;
+  height: 100vh;
+  background-color: #FFFFFF;
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  animation: slideIn 0.25s ease;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid #E8E8F0;
+  flex-shrink: 0;
+}
+
+.modalHeader h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1A1A2E;
+}
+
+.modalClose {
+  color: #8C8CA1;
+  cursor: pointer;
+}
+
+.modalClose:hover {
+  color: #1A1A2E;
+}
+
+.modalBody {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.modalBody .formRow {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.modalBody .formRow:last-child {
+  margin-bottom: 0;
+}
+
+.modalBody .label {
+  width: 80px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1A1A2E;
+}
+
+.required {
+  color: #FF4D4F;
+  margin-left: 2px;
+}
+
+.modalBody .input {
+  flex: 1;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #E0E0E8;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #1A1A2E;
+  background-color: #FFFFFF;
+}
+
+.modalBody .input:focus {
+  outline: none;
+  border-color: #4D7CFE;
+}
+
+.modalBody .valueText {
+  flex: 1;
+  font-size: 13px;
+  color: #1A1A2E;
+  line-height: 36px;
+}
+
+.modalFooter {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #E8E8F0;
+  flex-shrink: 0;
+}
+
+.cancelBtn {
+  padding: 8px 20px;
+  border: 1px solid #D9D9E0;
+  border-radius: 6px;
+  background-color: #FFFFFF;
+  font-size: 13px;
+  color: #1A1A2E;
+  cursor: pointer;
+}
+
+.cancelBtn:hover {
+  background-color: #F5F5F8;
+}
+
+.confirmBtn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4D7CFE;
+  font-size: 13px;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+
+.confirmBtn:hover {
+  background-color: #3D6CE8;
+}
